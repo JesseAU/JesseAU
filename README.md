@@ -1,4 +1,4 @@
-<!-- ░▒▓█ JesseAU █▓▒░ — perfil estilo breakcore -->
+<!-- ░▒▓█ JesseAU █▓▒░ -->
 
 <p align="center">
   <img src="./banner.svg" width="100%" alt="JesseAU" />
@@ -30,7 +30,7 @@ const jesse = {
   estudios:   "Desarrollo de Software — SENATI",
   stack:      ["APIs REST", "SQL", "Python", "JavaScript", "Power BI"],
   ahora:      "construyendo una plataforma e-learning con pasarela de pagos",
-  modo:       "breakcore.exe ▓▓▓▓▓▓▓░░░ 70%",
+  modo:       "grey_days.exe ▓▓▓▓▓▓▓░░░ 70%",
 };
 ```
 
