@@ -1,7 +1,7 @@
 <!-- ░▒▓█ JesseAU █▓▒░ — perfil estilo breakcore -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff00cc,50:7a00ff,100:00fff0&height=220&section=header&text=JesseAU&fontSize=80&fontColor=ffffff&animation=twinkling&stroke=ff00cc&strokeWidth=2&desc=%E2%96%91%E2%96%92%E2%96%93%20backend%20%2F%2F%20databases%20%2F%2F%20chaos%20%E2%96%93%E2%96%92%E2%96%91&descSize=18&descAlignY=75" />
+  <img src="./banner.svg" width="100%" alt="JesseAU" />
 </p>
 
 <p align="center">
