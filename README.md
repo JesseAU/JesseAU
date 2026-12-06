@@ -25,7 +25,7 @@
 ```js
 const jesse = {
   nombre:     "Zaid Uriarte",
-  ubicacion:  "Callao, Perú 🇵🇪",
+  ubicacion:  "volando, en las nubes ☁️",
   rol:        "Desarrollador Backend & Base de Datos @ B. SOFT GROUP",
   estudios:   "Desarrollo de Software — SENATI",
   stack:      ["APIs REST", "SQL", "Python", "JavaScript", "Power BI"],
