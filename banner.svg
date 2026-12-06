@@ -40,7 +40,7 @@
     <text x="960" y="44" text-anchor="end">SS / 2026</text>
     <text x="500" y="264" text-anchor="middle" font-size="13" letter-spacing="9">BACKEND // DATABASES // GREY DAYS</text>
     <text x="40" y="264" font-size="10" fill="#ff00cc">● REC<animate attributeName="opacity" values="1;0;1" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/></text>
-    <text x="960" y="264" text-anchor="end" font-size="10">LIMA · PE</text>
+    <text x="960" y="264" text-anchor="end" font-size="10">EN LAS NUBES ☁</text>
   </g>
   <line x1="40" y1="60" x2="960" y2="60" stroke="#ffffff" stroke-opacity="0.25"/>
   <line x1="40" y1="238" x2="960" y2="238" stroke="#ffffff" stroke-opacity="0.25"/>
